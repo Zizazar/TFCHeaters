@@ -1,17 +1,20 @@
 {
   "block.tfcheaters.heater": "Heater",
+  "gui.tfcheaters.creative_tab": "TFC Heaters",
   "tooltip.tfcheaters.no_fuel": "No fuel",
-  "tooltip.tfcheaters.state": "State: %s",
   "tooltip.tfcheaters.cooling": "Cooling",
   "tooltip.tfcheaters.heating": "Heating",
   "tooltip.tfcheaters.idle": "Idle",
   "config.jade.plugin_tfcheaters.heater_data": "Heater Display",
   "config.jade.plugin_tfcheaters.electric_heater_data": "Electric Heater Display",
-  "tooltip.tfcheaters.heat_temp": "Heat: %s",
+  "tooltip.tfcheaters.heat_temp": "Heat: ",
   "block.tfcheaters.ev_electric_heater": "§5Advanced Electric Heater III§r",
   "block.tfcheaters.hv_electric_heater": "§6Advanced Electric Heater II§r",
   "block.tfcheaters.lv_electric_heater": "Basic Electric Heater §r",
   "block.tfcheaters.mv_electric_heater": "§bAdvanced Electric Heater §r",
-  "gui.tfc_heaters.heat": "Current heat: %s",
-  "gui.tfc_heaters.target_heat": "Target heat: %s"
+  "gui.tfc_heaters.target_heat": "Target heat: %s",
+  "gui.tfc_heaters.current_heat": "Current Heat: %s",
+  "gui.tfc_heaters.heat_slider_label": "Set target heat",
+  "tooltip.tfcheaters.working": "Working",
+  "tooltip.tfcheaters.heat_range": "§eRange: §r%s blocks"
 }

@@ -1,10 +1,20 @@
 {
   "block.tfcheaters.heater": "Нагреватель",
+  "gui.tfcheaters.creative_tab": "TFC Нагреватели",
   "tooltip.tfcheaters.no_fuel": "Нет топлива",
+  "tooltip.tfcheaters.cooling": "Охлаждение",
+  "tooltip.tfcheaters.heating": "Нагрев",
+  "tooltip.tfcheaters.idle": "Простой",
   "config.jade.plugin_tfcheaters.heater_data": "Отображение времени топлива нагревателя",
-  "tooltip.tfcheaters.heat_temp": "Нагрев: %s",
+  "config.jade.plugin_tfcheaters.electric_heater_data": "Electric Heater Display",
+  "tooltip.tfcheaters.heat_temp": "Нагрев: ",
   "block.tfcheaters.ev_electric_heater": "§5Продвинутый электрический нагреватель III§r",
   "block.tfcheaters.hv_electric_heater": "§6Продвинутый электрический нагреватель II§r",
   "block.tfcheaters.lv_electric_heater": "Базовый электрический нагреватель §r",
-  "block.tfcheaters.mv_electric_heater": "§bПродвинутый электрический нагреватель §r"
+  "block.tfcheaters.mv_electric_heater": "§bПродвинутый электрический нагреватель §r",
+  "gui.tfc_heaters.target_heat": "Целевой нагрев: %s",
+  "gui.tfc_heaters.current_heat": "Нагрев: %s",
+  "gui.tfc_heaters.heat_slider_label": "Температура",
+  "tooltip.tfcheaters.working": "Работает",
+  "tooltip.tfcheaters.heat_range": "§eРадиус: §r%s блоков"
 }

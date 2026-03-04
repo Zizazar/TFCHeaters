@@ -18,12 +18,14 @@ import snownee.jade.api.BlockAccessor;
 import snownee.jade.api.ITooltip;
 import snownee.jade.api.config.IPluginConfig;
 
+import static com.zizazr.tfcheaters.compat.gtceu.machines.ElectricHeaterMachine.CONSUMPTION;
+
 
 public class ElectricHeaterDataProvider extends BlockInfoProvider<ElectricHeaterMachine> {
 
 
     public ElectricHeaterDataProvider() {
-        super(new ResourceLocation(TFCHeaters.MODID, "electric_heater_data"));
+        super(TFCHeaters.id("electric_heater_data"));
     }
 
     @Nullable
@@ -45,13 +47,19 @@ public class ElectricHeaterDataProvider extends BlockInfoProvider<ElectricHeater
 
     @Override
     protected void addTooltip(CompoundTag capData, ITooltip tooltip, Player player, BlockAccessor block, BlockEntity blockEntity, IPluginConfig config) {
-        ElectricHeaterMachine.HeaterState state;
-
-        try {
-            state = ElectricHeaterMachine.HeaterState.valueOf(capData.getString("state"));
-            tooltip.add(Component.translatable("tooltip.tfcheaters.state").append(ElectricHeaterMachine.getStateText(state)));
+        assert blockEntity.getLevel() != null;
+        if (MetaMachine.getMachine(blockEntity.getLevel(), blockEntity.getBlockPos()) instanceof ElectricHeaterMachine electricHeater)
+        {
+            if (!capData.contains("state")) return;
+            if (player.isShiftKeyDown()) {
+                tooltip.add(Component.translatable("gtceu.top.energy_consumption").append(" ")
+                        .append(Component.translatable("gtceu.universal.padded_parentheses",
+                                (Component.translatable("gtceu.recipe.eu.total",
+                                        FormattingUtil.formatNumbers(CONSUMPTION(electricHeater.getTier())))))));
+            }
+            tooltip.add(ElectricHeaterMachine.getStateText(
+                    ElectricHeaterMachine.HeaterState.valueOf(capData.getString("state"))));
             tooltip.add(Component.translatable("tooltip.tfcheaters.heat_temp", String.valueOf(capData.getFloat("heat"))));
-        } catch (IllegalArgumentException ignored) {
         }
 
     }

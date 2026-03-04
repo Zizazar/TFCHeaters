@@ -22,7 +22,9 @@ public class HeaterTempProviders {
         }
         if (MetaMachine.getMachine(entity.getLevel(), entity.getBlockPos())
                 instanceof ElectricHeaterMachine heaterMachine) {
-            return Optional.of(new TempModifier("heater", heaterMachine.getCurrentHeat(), 1.0f));
+            return Optional.of(new TempModifier("heater",
+                    heaterMachine.getCurrentHeat(),
+                    (float) ElectricHeaterMachine.RANGE(heaterMachine.getTier()) / 8));
         }
 
         return Optional.empty();

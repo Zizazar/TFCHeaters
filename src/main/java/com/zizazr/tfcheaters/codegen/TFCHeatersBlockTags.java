@@ -18,7 +18,7 @@ public class TFCHeatersBlockTags extends BlockTagsProvider {
         super(output, lookupProvider, TFCHeaters.MODID, existingFileHelper);
     }
 
-    public static final TagKey<Block> WRENCH_PICKUP = BlockTags.create(new ResourceLocation("create", "wrench_pickup"));
+    public static final TagKey<Block> WRENCH_PICKUP = BlockTags.create(ResourceLocation.fromNamespaceAndPath("create", "wrench_pickup"));
 
     @Override
     protected void addTags(HolderLookup.Provider provider) {

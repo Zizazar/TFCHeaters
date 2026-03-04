@@ -24,6 +24,7 @@ public class HeatersEventHandler {
                 level.setBlock(event.getPos(), state.setValue(HeaterBlock.ENABLED, true), 3);
                 level.playSound(null, event.getPos(), SoundEvents.FIRECHARGE_USE, SoundSource.BLOCKS, 1.0f, 1.0f);
                 heater.markForSync();
+                heater.resetCounter();
             }
             event.setCanceled(true);
         }

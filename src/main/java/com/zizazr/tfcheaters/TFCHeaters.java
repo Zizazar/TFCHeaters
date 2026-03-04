@@ -1,31 +1,25 @@
 package com.zizazr.tfcheaters;
 
-import com.gregtechceu.gtceu.utils.FormattingUtil;
 import com.lumintorious.tfcambiental.api.AmbientalRegistry;
 import com.mojang.logging.LogUtils;
 import com.zizazr.tfcheaters.blockentities.HeaterBlockEntity;
 import com.zizazr.tfcheaters.blocks.HeaterBlock;
 import com.zizazr.tfcheaters.compat.HeaterTempProviders;
 import com.zizazr.tfcheaters.compat.gtceu.GTIntegration;
-import net.minecraft.commands.Commands;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
-import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BlockEntityType;
-import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
-import net.minecraftforge.event.server.ServerStartingEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.ModList;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.config.ModConfig;
-import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.registries.DeferredRegister;
@@ -67,9 +61,8 @@ public class TFCHeaters
     // Common creative tab for TFC Heaters
     public static final RegistryObject<CreativeModeTab> HEATER_TAB = CREATIVE_MODE_TABS.register("tfc_heaters", () -> CreativeModeTab.builder()
             .icon(() -> HEATER_BLOCK_ITEM.get().getDefaultInstance())
-            .displayItems((parameters, output) -> {
-                output.accept(HEATER_BLOCK_ITEM.get());
-            }).build());
+            .title(Component.translatable("gui.tfcheaters.creative_tab"))
+            .displayItems((parameters, output) -> output.accept(HEATER_BLOCK_ITEM.get())).build());
 
     public TFCHeaters(FMLJavaModLoadingContext context)
     {
@@ -118,5 +111,9 @@ public class TFCHeaters
 
     public void registerAmbientalIntegration() {
         AmbientalRegistry.BLOCK_ENTITIES.register(HeaterTempProviders::handleHeater);
+    }
+
+    public static ResourceLocation id(String name) {
+        return ResourceLocation.fromNamespaceAndPath(MODID, name);
     }
 }

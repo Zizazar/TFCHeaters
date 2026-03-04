@@ -17,6 +17,7 @@ public class TFCHeatersMachines {
             (tier, builder) -> builder
                     .langValue("%s Electric Heater %s".formatted(GTValues.VLVH[tier], GTValues.VLVT[tier]))
                     .tooltips(
+                            Component.translatable("tooltip.tfcheaters.heat_range", ElectricHeaterMachine.RANGE(tier)),
                             Component.translatable("gtceu.universal.tooltip.voltage_in",
                                     FormattingUtil.formatNumbers(GTValues.V[tier]), GTValues.VNF[tier]),
                             Component.translatable("gtceu.universal.tooltip.energy_storage_capacity",

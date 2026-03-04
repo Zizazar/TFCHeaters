@@ -45,7 +45,7 @@ public class Config
                 if (parts.length != 2) return false;
                 try {
                     Integer.parseInt(parts[1].trim());
-                    ResourceLocation rl = new ResourceLocation(parts[0].trim());
+                    ResourceLocation rl = ResourceLocation.parse(parts[0].trim());
                     return ForgeRegistries.FLUIDS.containsKey(rl);
                 } catch (NumberFormatException e) {
                     return false;
