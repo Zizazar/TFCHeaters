@@ -1,0 +1,55 @@
+[26февр.2026 15:21:37.455] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, C:\Users\user\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.10, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, tfcheaters, --all, --output, C:\Users\user\Downloads\tfc-heaters\src\generated\resources, --existing, C:\Users\user\Downloads\tfc-heaters\src\main\resources, --existing-mod, gtceu]
+[26февр.2026 15:21:37.460] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.11 by Oracle Corporation; OS Windows 10 arch amd64 version 10.0
+[26февр.2026 15:21:37.546] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
+[26февр.2026 15:21:37.581] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/user/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
+[26февр.2026 15:21:37.839] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\user\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.10\ccc533c7dd67e0983217197d7549c8b49e7ab453\javafmllanguage-1.20.1-47.4.10.jar is missing mods.toml file
+[26февр.2026 15:21:37.841] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\user\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.10\e9a2879fe3612ea34b9728ec2633304a1e67d480\lowcodelanguage-1.20.1-47.4.10.jar is missing mods.toml file
+[26февр.2026 15:21:37.843] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\user\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.10\ec5cefbbc65c67302b8fac317010faab85fa14b9\mclanguage-1.20.1-47.4.10.jar is missing mods.toml file
+[26февр.2026 15:21:37.845] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\user\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.10\94dae566be650566ea9115a1414ab76bfcf5a804\fmlcore-1.20.1-47.4.10.jar is missing mods.toml file
+[26февр.2026 15:21:38.070] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: ldlib. Using Mod File: C:\Users\user\.gradle\caches\forge_gradle\deobf_dependencies\com\lowdragmc\ldlib\ldlib-forge-1.20.1\1.0.49_mapped_official_1.20.1\ldlib-forge-1.20.1-1.0.49_mapped_official_1.20.1.jar
+[26февр.2026 15:21:38.071] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 4 dependencies adding them to mods collection
+[26февр.2026 15:21:39.811] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[26февр.2026 15:21:39.823] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, C:\Users\user\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, tfcheaters, --all, --output, C:\Users\user\Downloads\tfc-heaters\src\generated\resources, --existing, C:\Users\user\Downloads\tfc-heaters\src\main\resources, --existing-mod, gtceu]
+[26февр.2026 15:21:40.042] [main/INFO] [mixin/]: Remapping refMap configuration.refmap.json using C:\Users\user\Downloads\tfc-heaters/build/createSrgToMcp/output.srg
+[26февр.2026 15:21:40.043] [main/INFO] [mixin/]: Remapping refMap jade.refmap.json using C:\Users\user\Downloads\tfc-heaters/build/createSrgToMcp/output.srg
+[26февр.2026 15:21:40.050] [main/INFO] [mixin/]: Remapping refMap ldlib-common-1.20.1-ldlib-common-refmap.json using C:\Users\user\Downloads\tfc-heaters/build/createSrgToMcp/output.srg
+[26февр.2026 15:21:40.051] [main/INFO] [mixin/]: Remapping refMap ldlib-forge-1.20.1-ldlib-forge-refmap.json using C:\Users\user\Downloads\tfc-heaters/build/createSrgToMcp/output.srg
+[26февр.2026 15:21:40.053] [main/INFO] [mixin/]: Remapping refMap gtceu.refmap.json using C:\Users\user\Downloads\tfc-heaters/build/createSrgToMcp/output.srg
+[26февр.2026 15:21:40.054] [main/INFO] [mixin/]: Remapping refMap tfc.refmap.json using C:\Users\user\Downloads\tfc-heaters/build/createSrgToMcp/output.srg
+[26февр.2026 15:21:40.054] [main/INFO] [mixin/]: Remapping refMap curios.refmap.json using C:\Users\user\Downloads\tfc-heaters/build/createSrgToMcp/output.srg
+[26февр.2026 15:21:40.054] [main/INFO] [mixin/]: Remapping refMap patchouli.refmap.json using C:\Users\user\Downloads\tfc-heaters/build/createSrgToMcp/output.srg
+[26февр.2026 15:21:40.532] [main/WARN] [mixin/]: Error loading class: loaderCommon/forge/com/seibel/distanthorizons/common/wrappers/worldGeneration/mimicObject/ChunkLoader (java.lang.ClassNotFoundException: loaderCommon.forge.com.seibel.distanthorizons.common.wrappers.worldGeneration.mimicObject.ChunkLoader)
+[26февр.2026 15:21:40.554] [main/WARN] [mixin/]: Error loading class: me/jellysquid/mods/sodium/client/render/chunk/compile/pipeline/FluidRenderer (java.lang.ClassNotFoundException: me.jellysquid.mods.sodium.client.render.chunk.compile.pipeline.FluidRenderer)
+[26февр.2026 15:21:40.884] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [tfcheaters]
+[26февр.2026 15:21:40.949] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[26февр.2026 15:21:44.343] [modloading-worker-0/INFO] [GregTechCEu/]: GregTechCEu is initializing...
+[26февр.2026 15:21:44.366] [modloading-worker-0/INFO] [LowDragLib/]: LowDragLib is initializing on platform: Forge
+[26февр.2026 15:21:44.369] [modloading-worker-0/INFO] [net.dries007.tfc.TerraFirmaCraft/]: Initializing TerraFirmaCraft
+[26февр.2026 15:21:44.370] [modloading-worker-0/INFO] [net.dries007.tfc.TerraFirmaCraft/]: Options: Assertions Enabled = false, Bootstrap = false, Test = false, Debug Logging = true
+[26февр.2026 15:21:44.385] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.10, for MC 1.20.1 with MCP 20230612.114412
+[26февр.2026 15:21:44.402] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.10 Initialized
+[26февр.2026 15:21:44.461] [modloading-worker-0/INFO] [com.zizazr.tfcheaters.TFCHeaters/]: GTCEU detected, initializing integration
+[26февр.2026 15:21:44.517] [modloading-worker-0/INFO] [Configuration/FileWatching]: Registered configuration config for auto-sync function
+[26февр.2026 15:21:44.618] [modloading-worker-0/INFO] [Configuration/FileWatching]: Registered gtceu config for auto-sync function
+[26февр.2026 15:21:44.627] [modloading-worker-0/INFO] [GregTechCEu/]: High-Tier is Enabled.
+[26февр.2026 15:21:44.837] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
+[26февр.2026 15:21:44.845] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 4.980 ms
+[26февр.2026 15:21:45.432] [main/INFO] [GregTechCEu/]: GTCEu common proxy init!
+[26февр.2026 15:21:45.473] [main/INFO] [GregTechCEu/]: Registering material registries
+[26февр.2026 15:21:45.473] [main/INFO] [GregTechCEu/]: Registering GTCEu Materials
+[26февр.2026 15:21:45.565] [main/INFO] [GregTechCEu/]: Registering addon Materials
+[26февр.2026 15:21:45.940] [main/WARN] [GregTechCEu/]: FluidStorageKey{gtceu:liquid} already has an associated fluid for material gtceu:water
+[26февр.2026 15:21:45.953] [main/WARN] [GregTechCEu/]: FluidStorageKey{gtceu:liquid} already has an associated fluid for material gtceu:lava
+[26февр.2026 15:21:45.959] [main/WARN] [GregTechCEu/]: FluidStorageKey{gtceu:liquid} already has an associated fluid for material gtceu:milk
+[26февр.2026 15:21:46.872] [main/INFO] [GregTechCEu/]: Registering KeyBinds
+[26февр.2026 15:21:46.876] [main/WARN] [net.minecraftforge.fml.DeferredWorkQueue/LOADING]: Mod 'gtceu' took 1.444 s to run a deferred task.
+[26февр.2026 15:21:48.921] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/user/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.10_mapped_official_1.20.1/forge-1.20.1-47.4.10_mapped_official_1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[26февр.2026 15:21:48.923] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/user/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.10_mapped_official_1.20.1/forge-1.20.1-47.4.10_mapped_official_1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[26февр.2026 15:21:49.033] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Registrate Provider for tfcheaters [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
+[26февр.2026 15:21:49.210] [main/INFO] [net.minecraft.data.DataGenerator/]: Registrate Provider for tfcheaters [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider] finished after 176 ms
+[26февр.2026 15:21:49.211] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:block mod id tfcheaters
+[26февр.2026 15:21:49.226] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:block mod id tfcheaters finished after 14 ms
+[26февр.2026 15:21:49.226] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
+[26февр.2026 15:21:49.243] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 16 ms
+[26февр.2026 15:21:49.243] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 210 ms
+[26февр.2026 15:21:49.246] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 17, old count: 3, new count: 18, removed stale: 0, written: 14

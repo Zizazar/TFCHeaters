@@ -1,0 +1,15 @@
+// 1.20.1	2026-02-26T15:21:49.2446722	Registrate Provider for tfcheaters [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
+365dbdae9832e481d45b4671703af41e48652575 assets/tfcheaters/blockstates/ev_electric_heater.json
+aad80e21aed90b7446dc2a6ae2bfb9cd5576b9cc assets/tfcheaters/blockstates/hv_electric_heater.json
+0e2b60714be21d3b6752bbe2c229ac28d455254f assets/tfcheaters/blockstates/lv_electric_heater.json
+fce69764326151f94b3859af204543fb6eb0f084 assets/tfcheaters/blockstates/mv_electric_heater.json
+0817ff33d1683aa37e0824115bd41975ff37f242 assets/tfcheaters/lang/en_ud.json
+1804c464186484942d1e48efd18582440207f4dd assets/tfcheaters/lang/en_us.json
+f11721fc102ec47c015d2f4661abfecd252f1909 assets/tfcheaters/models/block/machine/ev_electric_heater.json
+c34b6bc37facaa39152d0acd5a426808901bbe87 assets/tfcheaters/models/block/machine/hv_electric_heater.json
+8f0e18e1b35d3c0743032d9be309c1df7ea226d0 assets/tfcheaters/models/block/machine/lv_electric_heater.json
+56fee259cf41363e7b6fca134be42bc242ef88fe assets/tfcheaters/models/block/machine/mv_electric_heater.json
+ed44624c02f1fbbb5ba512be1ec709aa4516d59a assets/tfcheaters/models/item/ev_electric_heater.json
+8e08661a356554a16c304749523c1cc08cc26baf assets/tfcheaters/models/item/hv_electric_heater.json
+cdb6b6cd63caf1943d34d8b28afc3f879586b5c4 assets/tfcheaters/models/item/lv_electric_heater.json
+2408bfc797b402d08ef1220b1705cc67a7df632b assets/tfcheaters/models/item/mv_electric_heater.json

@@ -1,0 +1,10 @@
+{
+  "block.tfcheaters.heater": "Нагреватель",
+  "tooltip.tfcheaters.no_fuel": "Нет топлива",
+  "config.jade.plugin_tfcheaters.heater_data": "Отображение времени топлива нагревателя",
+  "tooltip.tfcheaters.heat_temp": "Нагрев: %s",
+  "block.tfcheaters.ev_electric_heater": "§5Продвинутый электрический нагреватель III§r",
+  "block.tfcheaters.hv_electric_heater": "§6Продвинутый электрический нагреватель II§r",
+  "block.tfcheaters.lv_electric_heater": "Базовый электрический нагреватель §r",
+  "block.tfcheaters.mv_electric_heater": "§bПродвинутый электрический нагреватель §r"
+}

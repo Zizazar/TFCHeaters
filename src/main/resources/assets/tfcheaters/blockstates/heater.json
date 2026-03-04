@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "enabled=false": {
+      "model": "tfcheaters:block/heater"
+    },
+    "enabled=true": {
+      "model": "tfcheaters:block/heater_enabled"
+    }
+  }
+}
