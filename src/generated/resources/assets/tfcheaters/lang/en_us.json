@@ -5,7 +5,7 @@
   "tooltip.tfcheaters.cooling": "Cooling",
   "tooltip.tfcheaters.heating": "Heating",
   "tooltip.tfcheaters.idle": "Idle",
-  "config.jade.plugin_tfcheaters.heater_data": "Heater Display",
+  "config.jade.plugin_tfh.heater_data": "Heater Display",
   "config.jade.plugin_tfcheaters.electric_heater_data": "Electric Heater Display",
   "tooltip.tfcheaters.heat_temp": "Heat: ",
   "block.tfcheaters.ev_electric_heater": "§5Advanced Electric Heater III§r",

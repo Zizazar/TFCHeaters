@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "tfc:crucible"
+    },
+    "R": {
+      "item": "tfc:metal/rod/bronze"
+    },
+    "S": {
+      "item": "tfc:metal/sheet/bronze"
+    }
+  },
+  "pattern": [
+    "RSR",
+    "SCS",
+    "RSR"
+  ],
+  "result": {
+    "item": "tfcheaters:heater"
+  },
+  "show_notification": true
+}

@@ -22,12 +22,12 @@ public class GTIntegration {
     }
 
     public static void registerMachines(GTCEuAPI.RegisterEvent<ResourceLocation, MachineDefinition> event) {
-        TFCHeatersMachines.init();
+        TFHMachines.init();
     }
 
     public static void addItemsToCreativeTab(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == TFCHeaters.HEATER_TAB.getKey()) {
-            for (MachineDefinition machine : TFCHeatersMachines.ELECTRIC_HEATER) {
+            for (MachineDefinition machine : TFHMachines.ELECTRIC_HEATER) {
                 if (machine == null) continue;
                 event.accept(machine.asStack());
             }

@@ -21,9 +21,9 @@ public class DataGenerators {
         CompletableFuture<HolderLookup.Provider> lookupProvider = event.getLookupProvider();
 
 
-        generator.addProvider(event.includeServer(), new TFCHeatersBlockTags(packOutput, lookupProvider, existingFileHelper));
+        generator.addProvider(event.includeServer(), new TFHBlockTags(packOutput, lookupProvider, existingFileHelper));
+        generator.addProvider(event.includeServer(), new TFHRecipes(packOutput));
 
-
-        generator.addProvider(event.includeServer(), TFCHeatersLootTableProvider.create(packOutput));
+        generator.addProvider(event.includeServer(), TFHLootTableProvider.create(packOutput));
     }
 }

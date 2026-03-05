@@ -3,7 +3,6 @@ package com.zizazr.tfcheaters.compat.jade;
 import com.zizazr.tfcheaters.TFCHeaters;
 import com.zizazr.tfcheaters.blockentities.HeaterBlockEntity;
 import com.zizazr.tfcheaters.blocks.HeaterBlock;
-import com.zizazr.tfcheaters.compat.gtceu.machines.ElectricHeaterMachine;
 import com.zizazr.tfcheaters.compat.jade.components.HeaterComponentProvider;
 import com.zizazr.tfcheaters.compat.jade.data.ElectricHeaterDataProvider;
 import com.zizazr.tfcheaters.compat.jade.data.HeaterDataProvider;

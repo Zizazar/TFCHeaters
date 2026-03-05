@@ -1,43 +1,28 @@
 package com.zizazr.tfcheaters.compat.gtceu.machines;
 
-import com.gregtechceu.gtceu.api.capability.recipe.IO;
 import com.gregtechceu.gtceu.api.gui.GuiTextures;
-import com.gregtechceu.gtceu.api.gui.fancy.TooltipsPanel;
+import com.gregtechceu.gtceu.api.gui.widget.IntInputWidget;
+import com.gregtechceu.gtceu.api.gui.widget.LongInputWidget;
+import com.gregtechceu.gtceu.api.gui.widget.NumberInputWidget;
 import com.gregtechceu.gtceu.api.gui.widget.ToggleButtonWidget;
 import com.gregtechceu.gtceu.api.machine.IMachineBlockEntity;
 import com.gregtechceu.gtceu.api.machine.TieredEnergyMachine;
 import com.gregtechceu.gtceu.api.machine.feature.IFancyUIMachine;
-import com.gregtechceu.gtceu.api.machine.trait.NotifiableItemStackHandler;
 import com.gregtechceu.gtceu.api.sound.AutoReleasedSound;
-import com.gregtechceu.gtceu.api.sound.SoundEntry;
 import com.gregtechceu.gtceu.common.data.GTSoundEntries;
 import com.gregtechceu.gtceu.common.network.GTNetwork;
 import com.gregtechceu.gtceu.utils.FormattingUtil;
-import com.gregtechceu.gtceu.utils.GTUtil;
-import com.lowdragmc.lowdraglib.gui.modular.ModularUI;
-import com.lowdragmc.lowdraglib.gui.texture.IGuiTexture;
-import com.lowdragmc.lowdraglib.gui.texture.ProgressTexture;
 import com.lowdragmc.lowdraglib.gui.widget.*;
 import com.lowdragmc.lowdraglib.syncdata.annotation.DescSynced;
 import com.lowdragmc.lowdraglib.syncdata.annotation.Persisted;
 import com.lowdragmc.lowdraglib.syncdata.field.ManagedFieldHolder;
-import com.zizazr.tfcheaters.TFCHeaters;
 import com.zizazr.tfcheaters.compat.gtceu.GTHeaterTargetTempChangePacket;
 import net.minecraft.ChatFormatting;
-import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
-import net.minecraft.sounds.SoundEvents;
-import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.Mth;
-import net.minecraft.util.RandomSource;
-import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.level.Level;
 import org.jetbrains.annotations.NotNull;
-import org.openjdk.nashorn.internal.objects.annotations.Getter;
-import org.openjdk.nashorn.internal.objects.annotations.Setter;
 
 import java.util.List;
-import java.util.Map;
 
 public class ElectricHeaterMachine extends TieredEnergyMachine implements IFancyUIMachine {
 
@@ -96,11 +81,11 @@ public class ElectricHeaterMachine extends TieredEnergyMachine implements IFancy
     }
 
     private void playWorkingSound() {
-        if (sound != null) return;
+        if (sound != null || !getLevel().isClientSide) return;
         sound = GTSoundEntries.FURNACE.playAutoReleasedSound(this::isWorkingEnabled, getPos(), true, 0, 0.2f, 0.5f);
     }
     private void stopWorkingSound() {
-        if (sound == null) return;
+        if (sound == null || !getLevel().isClientSide) return;
         sound.release();
         sound = null;
     }
@@ -150,6 +135,7 @@ public class ElectricHeaterMachine extends TieredEnergyMachine implements IFancy
     public final float getTargetHeat() {
         return targetHeatPercent * MAX_HEAT(tier);
     }
+    public final void setTargetHeat(float target) {this.targetHeatPercent = target / MAX_HEAT(tier);}
     public final float getCurrentHeat() {
         return heat;
     }
@@ -179,28 +165,33 @@ public class ElectricHeaterMachine extends TieredEnergyMachine implements IFancy
         var settings = new WidgetGroup(5, 60, 162, 30);
         var centerX = group.getSize().width / 2;
 
-        var sliderLabel = new LabelWidget(centerX - 50, 0, Component.translatable("gui.tfc_heaters.heat_slider_label"));
-        settings.addWidget(sliderLabel);
+//        var sliderLabel = new LabelWidget(centerX - 50, 0, Component.translatable("gui.tfc_heaters.heat_slider_label"));
+//        settings.addWidget(sliderLabel);
 
-        var heatSlider = new SliderWidget(centerX - 50, 10, 100, 10);
-        heatSlider.setBackground(GuiTextures.SLIDER_BACKGROUND);
-        heatSlider.setHandleTexture(GuiTextures.BUTTON);
-        heatSlider.setHandleHoverTexture(GuiTextures.VANILLA_BUTTON);
-        heatSlider.setDirection(SliderWidget.SliderDirection.HORIZONTAL);
-        heatSlider.setMinAmount(0);
-        heatSlider.setMaxAmount(1);
-        heatSlider.setSliderValueProvider(() -> targetHeatPercent);
-        heatSlider.setSliderCallback(amount -> {
-            setTargetHeatPercent(amount);
-            GTNetwork.sendToServer(new GTHeaterTargetTempChangePacket(amount, this.getPos()));
-        });
-        settings.addWidget(heatSlider);
+//        var heatSlider = new SliderWidget(centerX - 50, 10, 100, 10);
+//        heatSlider.setBackground(GuiTextures.SLIDER_BACKGROUND);
+//        heatSlider.setHandleTexture(GuiTextures.BUTTON);
+//        heatSlider.setHandleHoverTexture(GuiTextures.VANILLA_BUTTON);
+//        heatSlider.setDirection(SliderWidget.SliderDirection.HORIZONTAL);
+//        heatSlider.setMinAmount(0);
+//        heatSlider.setMaxAmount(1);
+//        heatSlider.setSliderValueProvider(() -> targetHeatPercent);
+//        heatSlider.setSliderCallback(amount -> {
+//            setTargetHeatPercent(amount);
+//            GTNetwork.sendToServer(new GTHeaterTargetTempChangePacket(amount, this.getPos()));
+//        });
+//        settings.addWidget(heatSlider);
 
-        var maxHeatLabel = new LabelWidget(heatSlider.getSelfPositionX() + heatSlider.getSizeWidth() + 2, heatSlider.getSelfPositionY(), String.valueOf(MAX_HEAT(tier)));
-        settings.addWidget(maxHeatLabel);
+//        var maxHeatLabel = new LabelWidget(heatSlider.getSelfPositionX() + heatSlider.getSizeWidth() + 2, heatSlider.getSelfPositionY(), String.valueOf(MAX_HEAT(tier)));
+//        settings.addWidget(maxHeatLabel);
+//
+//        var minHeatLabel = new LabelWidget(heatSlider.getSelfPositionX() - 8, heatSlider.getSelfPositionY(), String.valueOf(0));
+//        settings.addWidget(minHeatLabel);
 
-        var minHeatLabel = new LabelWidget(heatSlider.getSelfPositionX() - 8, heatSlider.getSelfPositionY(), String.valueOf(0));
-        settings.addWidget(minHeatLabel);
+        var numInput = new IntInputWidget(25, 2, 60, 18, () -> Mth.floor(getTargetHeat()), this::onTargetTempChange);
+        numInput.setMax(MAX_HEAT(tier));
+
+        settings.addWidget(numInput);
 
         var workingSwitch = new ToggleButtonWidget(2, 2, 18, 18,
                 GuiTextures.BUTTON_POWER, this::isWorkingEnabled, this::setWorkingEnabled);
@@ -208,6 +199,10 @@ public class ElectricHeaterMachine extends TieredEnergyMachine implements IFancy
 
         group.addWidget(settings);
         return group;
+    }
+
+    protected void onTargetTempChange(int amount){
+        setTargetHeat(amount);
     }
 
     public enum HeaterState {

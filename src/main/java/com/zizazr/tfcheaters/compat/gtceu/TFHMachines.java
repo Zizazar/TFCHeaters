@@ -10,7 +10,7 @@ import net.minecraft.network.chat.Component;
 
 import static com.zizazr.tfcheaters.compat.gtceu.GTIntegration.REGISTRATE;
 
-public class TFCHeatersMachines {
+public class TFHMachines {
 
     public static final MachineDefinition[] ELECTRIC_HEATER = GTMachineUtils.registerTieredMachines(REGISTRATE, "electric_heater",
             ElectricHeaterMachine::new,

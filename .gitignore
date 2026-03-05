@@ -20,6 +20,10 @@ build
 # other
 eclipse
 run
+logs
+*.log
+*.log.gz
+.cache
 
 # Files from Forge MDK
 forge*changelog.txt

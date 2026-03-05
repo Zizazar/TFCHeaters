@@ -13,8 +13,8 @@ import org.jetbrains.annotations.Nullable;
 
 import java.util.concurrent.CompletableFuture;
 
-public class TFCHeatersBlockTags extends BlockTagsProvider {
-    public TFCHeatersBlockTags(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider, @Nullable ExistingFileHelper existingFileHelper) {
+public class TFHBlockTags extends BlockTagsProvider {
+    public TFHBlockTags(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider, @Nullable ExistingFileHelper existingFileHelper) {
         super(output, lookupProvider, TFCHeaters.MODID, existingFileHelper);
     }
 

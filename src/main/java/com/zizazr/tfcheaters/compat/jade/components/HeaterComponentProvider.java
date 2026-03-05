@@ -1,9 +1,8 @@
 package com.zizazr.tfcheaters.compat.jade.components;
 
-import com.zizazr.tfcheaters.Config;
+import com.zizazr.tfcheaters.TFHConfig;
 import com.zizazr.tfcheaters.compat.jade.HeatersJadePlugin;
 import net.dries007.tfc.util.calendar.Calendars;
-import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import snownee.jade.api.BlockAccessor;
@@ -26,7 +25,7 @@ public enum HeaterComponentProvider implements IBlockComponentProvider {
 
             if (heat > 0.1f) {
                 tooltip.add(Component.translatable("tooltip.tfcheaters.heat_temp")
-                        .append(Component.literal(String.format("%.1f°C", heat)).withStyle(getHeatColor(heat, (float) Config.heaterMaxHeat))
+                        .append(Component.literal(String.format("%.1f°C", heat)).withStyle(getHeatColor(heat, (float) TFHConfig.heaterMaxHeat))
                         ));
             }
             if (remaining > 0) {

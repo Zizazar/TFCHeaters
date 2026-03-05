@@ -84,7 +84,7 @@ public class TFCHeaters
 
         modEventBus.addListener(this::addCreative);
 
-        context.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+        context.registerConfig(ModConfig.Type.COMMON, TFHConfig.SPEC);
 
 
         registerAmbientalIntegration();

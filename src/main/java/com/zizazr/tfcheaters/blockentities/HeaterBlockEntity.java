@@ -1,6 +1,6 @@
 package com.zizazr.tfcheaters.blockentities;
 
-import com.zizazr.tfcheaters.Config;
+import com.zizazr.tfcheaters.TFHConfig;
 import com.zizazr.tfcheaters.TFCHeaters;
 import com.zizazr.tfcheaters.blocks.HeaterBlock;
 import net.dries007.tfc.common.blockentities.TickCounterBlockEntity;
@@ -32,7 +32,7 @@ public class HeaterBlockEntity extends TickCounterBlockEntity implements FluidTa
 
     public HeaterBlockEntity(BlockPos blockPos, BlockState blockState) {
         super(TFCHeaters.HEATER_BLOCK_ENTITY.get(), blockPos, blockState);
-        tank = new InventoryFluidTank(Config.heaterCapacity, (stack) -> Config.heaterFuels.containsKey(stack.getFluid()), this);
+        tank = new InventoryFluidTank(TFHConfig.heaterCapacity, (stack) -> TFHConfig.heaterFuels.containsKey(stack.getFluid()), this);
     }
 
 
@@ -70,7 +70,7 @@ public class HeaterBlockEntity extends TickCounterBlockEntity implements FluidTa
     }
 
     public long getFuelBurnTime() {
-        return tank.getFluidAmount() > 0 ? Config.heaterFuels.get(tank.getFluid().getFluid()) : 0;
+        return tank.getFluidAmount() > 0 ? TFHConfig.heaterFuels.get(tank.getFluid().getFluid()) : 0;
     }
 
     public float getCurrentHeat() {
@@ -81,14 +81,14 @@ public class HeaterBlockEntity extends TickCounterBlockEntity implements FluidTa
         boolean heatChanged = false;
 
         if (state.getValue(HeaterBlock.ENABLED)) {
-            float targetHeat = (float) Config.heaterMaxHeat;
+            float targetHeat = (float) TFHConfig.heaterMaxHeat;
             if (entity.currentHeat < targetHeat) {
-                entity.currentHeat = (float) Math.min(targetHeat, entity.currentHeat + Config.heaterHeatRate);
+                entity.currentHeat = (float) Math.min(targetHeat, entity.currentHeat + TFHConfig.heaterHeatRate);
                 heatChanged = true;
             }
         } else {
             if (entity.currentHeat > 0) {
-                entity.currentHeat = (float) Math.max(0, entity.currentHeat - Config.heaterHeatRate);
+                entity.currentHeat = (float) Math.max(0, entity.currentHeat - TFHConfig.heaterHeatRate);
                 heatChanged = true;
             }
         }

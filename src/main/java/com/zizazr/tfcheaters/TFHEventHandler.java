@@ -3,17 +3,15 @@ package com.zizazr.tfcheaters;
 import com.zizazr.tfcheaters.blockentities.HeaterBlockEntity;
 import com.zizazr.tfcheaters.blocks.HeaterBlock;
 import net.dries007.tfc.util.events.StartFireEvent;
-import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 
 @Mod.EventBusSubscriber(modid = TFCHeaters.MODID, bus = Mod.EventBusSubscriber.Bus.FORGE)
-public class HeatersEventHandler {
+public class TFHEventHandler {
 
     @SubscribeEvent
     public static void onStartFire(StartFireEvent event) {

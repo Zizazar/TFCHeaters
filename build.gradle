@@ -128,7 +128,10 @@ repositories {
         name = "BlameJared"
         url = "https://maven.blamejared.com"
     }
-
+    maven { // JEI mirror, AE2
+        name = "ModMaven"
+        url = "https://modmaven.dev"
+    }
 
     maven {
         url "https://cursemaven.com"
@@ -149,6 +152,17 @@ repositories {
     }
     maven { url "https://maven.firstdarkdev.xyz/snapshots" } //LDLib
 
+    exclusiveContent { // KubeJS and Rhino
+        forRepository { maven { url = "https://maven.latvian.dev/releases" } }
+        filter { includeGroup("dev.latvian.mods")}
+    }
+    exclusiveContent { // shedaniel - REI, architectury, cloth-config
+        forRepository { maven { url = "https://maven.shedaniel.me/" } }
+        filter {
+            includeGroupAndSubgroups("me.shedaniel")
+            includeGroup("dev.architectury")
+        }
+    }
 }
 
 dependencies {
@@ -172,11 +186,7 @@ dependencies {
     //jarJar(group: 'com.tterrag.registrate', name: 'Registrate', version: "[MC1.20)")
     implementation(fg.deobf("com.gregtechceu.gtceu:gtceu-${minecraft_version}:${gtm_version}")) {transitive = false}
 
-    implementation(fg.deobf("com.lowdragmc.ldlib:ldlib-forge-1.20.1:1.0.49")) {
-        exclude group: 'appeng', module: 'appliedenergistics2-forge'
-        exclude group: 'dev.latvian.mods', module: 'kubejs-forge'
-        exclude group: 'dev.latvian.mods', module: 'rhino-forge'
-    }
+    implementation(fg.deobf("com.lowdragmc.ldlib:ldlib-forge-${minecraft_version}:${ldlib_version}"))
 
     implementation( fg.deobf("mezz.jei:jei-${minecraft_version}-forge:15.20.0.115")) {
         exclude group: 'com.tterrag.registrate'
